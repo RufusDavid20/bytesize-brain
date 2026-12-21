@@ -29,6 +29,17 @@
     .ticker{border-block:1px solid var(--line);background:#ffffff05;overflow:hidden}.ticker-inner{display:flex;justify-content:center;gap:30px;flex-wrap:wrap;padding:15px 0;font-weight:950;letter-spacing:.08em;text-transform:uppercase;font-size:.78rem}.ticker span:nth-child(3n+1){color:var(--red)}.ticker span:nth-child(3n+2){color:var(--yellow)}.ticker span:nth-child(3n){color:var(--teal)}
     section{padding:76px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:27px}.kicker{color:var(--red);font-weight:950;letter-spacing:.12em;text-transform:uppercase;font-size:.78rem}h2{font-size:clamp(2rem,4vw,3.3rem);letter-spacing:-.055em;line-height:1.05;margin:8px 0 0}.section-head p{max-width:400px;color:var(--muted);margin:0}
     .feature{display:grid;grid-template-columns:1.1fr .9fr;background:var(--panel);border:1px solid #ffffff16;border-radius:24px;overflow:hidden}.feature-copy{padding:clamp(25px,5vw,54px)}.issue-label{display:inline-block;background:var(--red);color:white;border-radius:6px;padding:5px 9px;font-size:.74rem;font-weight:950;letter-spacing:.08em;text-transform:uppercase}.feature h3{font-size:clamp(2rem,4vw,3.4rem);line-height:1;letter-spacing:-.06em;margin:19px 0}.feature-copy p{color:var(--muted);max-width:540px}.feature-art{min-height:330px;background:linear-gradient(135deg,#25243a,#152b39);display:flex;align-items:center;justify-content:center;padding:22px;position:relative;overflow:hidden}.feature-art:before{content:"₹25";position:absolute;font-size:9rem;font-weight:1000;color:#ffffff08;transform:rotate(-15deg)}.warning-card{position:relative;max-width:350px;width:100%;background:#fff;color:#17151b;padding:22px;border-radius:18px;box-shadow:8px 8px 0 var(--yellow);transform:rotate(2deg)}.warning-card .sms{font-size:.74rem;color:#6d6a78;font-weight:800}.warning-card strong{display:block;font-size:1.35rem;line-height:1.15;margin:9px 0}.warning-card .fake-link{color:#c6203b;font-weight:900;overflow-wrap:anywhere}.warning-card .stamp{display:inline-block;margin-top:15px;border:2px solid #e52e46;color:#e52e46;padding:4px 8px;font-weight:1000;transform:rotate(-5deg)}
+    .episode-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+    .episode-card{min-width:0;overflow:hidden;background:var(--panel);border:1px solid #ffffff20;border-radius:20px;display:flex;flex-direction:column}
+    .episode-art{height:240px;display:flex;align-items:center;justify-content:center;overflow:hidden;background:linear-gradient(135deg,#272038,#4b1c2d);position:relative}
+    .episode-art img{display:block;width:100%;height:100%;object-fit:contain}
+    .episode-one-art{flex-direction:column;color:#fff;font-weight:1000;line-height:.95;text-align:center;background:radial-gradient(circle at 70% 30%,#ff4056,#261525 65%)}
+    .episode-one-art span{font-size:clamp(4rem,9vw,7rem);color:#ffdc57;text-shadow:4px 4px 0 #17151b;letter-spacing:-.08em}
+    .episode-one-art strong{font-size:clamp(1.7rem,4vw,2.8rem);font-style:italic;text-shadow:3px 3px 0 #17151b}
+    .episode-copy{padding:24px;display:flex;flex-direction:column;align-items:flex-start;flex:1}
+    .episode-copy h3{font-size:clamp(1.5rem,3vw,2.2rem);line-height:1.05;letter-spacing:-.05em;margin:14px 0 8px}
+    .episode-copy p{color:var(--muted);margin:0 0 20px;flex:1}
+    @media(max-width:700px){.episode-grid{grid-template-columns:1fr}.episode-art{height:210px}}
     .tips{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}.tip{padding:22px;border:1px solid #ffffff17;background:#ffffff05;border-radius:18px}.tip-num{font-weight:1000;color:var(--teal);font-size:.78rem;letter-spacing:.1em}.tip h4{font-size:1.1rem;margin:10px 0 7px}.tip p{margin:0;color:var(--muted);font-size:.94rem}
     .team{background:linear-gradient(120deg,#1a1927,#141e29);border-block:1px solid #ffffff12;position:relative;isolation:isolate;overflow:hidden}.team:before{content:"";position:absolute;inset:0;z-index:-1;opacity:.17;pointer-events:none;background-image:radial-gradient(#ff4056 1.4px,transparent 1.4px);background-size:18px 18px;mask-image:linear-gradient(90deg,#000,transparent 65%)}
     .team-intro{max-width:760px}.team-intro p{color:var(--muted);max-width:650px}
@@ -79,7 +90,7 @@
     <a class="brand" href="#" aria-label="ByteSize Brain home"><span class="brand-mark">B</span><span>ByteSize <span style="color:var(--teal)">Brain</span></span></a>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menu ☰</button>
     <nav class="navlinks" id="main-nav" aria-label="Main navigation">
-      <a href="#">Home</a><a href="#episodes">Episodes</a><a href="#tips">Topics</a><a href="#tips">Resources</a><a href="#team">About</a><a class="pill" href="/episode-001.html">Read issue ↘</a>
+      <a href="#">Home</a><a href="#episodes">Episodes</a><a href="#topics">Topics</a><a href="#topics">Resources</a><a href="#team">About</a><a class="pill" href="/episode-002.html">Latest episode ↘</a>
     </nav>
   </header>
 
@@ -100,65 +111,82 @@
 
     <div class="ticker" aria-label="ByteSize Brain principles"><div class="wrap ticker-inner"><span>Pause before you tap</span><span>· Verify the sender</span><span>· Protect your details</span><span>· Think sharp</span></div></div>
 
-    <section id="newsletter" class="wrap">
+    <section id="latest" class="wrap">
       <div class="section-head">
-        <div><div class="kicker">The ByteSize newsletter</div><h2>One small read.<br>One smarter click.</h2></div>
-        <p>We break down the scams, tricks, and digital habits that matter in everyday life—without the technical lecture.</p>
+        <div><div class="kicker">Latest episode · Issue 002</div><h2>The Fake Customer Care Trap</h2></div>
+        <p>Bit nearly trusts a fake support number. Bytes spots the red flags before a scammer can get access.</p>
       </div>
-      <article class="feature" id="first-issue">
+      <article class="feature">
         <div class="feature-copy">
-          <span class="issue-label">First newsletter · Issue 001</span>
-          <h3>The ₹25<br>Delivery Scam</h3>
-          <p>Your parcel is “stuck.” A text says you only need to pay ₹25 to get it delivered. It feels tiny, routine, and urgent. That’s exactly why it can work.</p>
-          <p>Scammers may use a small payment request to lure you onto a fake website and steal your card, UPI, or personal details.</p>
-          <a class="pill" href="/episode-001.html">Learn the 3 safety checks ↓</a>
-        </div>
-        <div class="feature-art" aria-label="Illustration of a suspicious delivery payment message">
-          <div class="warning-card">
-            <div class="sms">MESSAGE · UNKNOWN SENDER</div>
-            <strong>Your parcel is on hold!</strong>
-            <div>Pay ₹25 now to reschedule delivery.</div>
-            <div class="fake-link">delivery-track-pay.example</div>
-            <span class="stamp">SUSPICIOUS!</span>
-          </div>
-        </div>
-      </article>
-      <article class="feature" id="episodes" style="margin-top:22px">
-        <div class="feature-copy">
-          <span class="issue-label">Latest comic · Episode 002</span>
-          <h3>The Fake<br>Customer Care Trap!</h3>
-          <p>A quick search can lead to a fake support number. Bit nearly falls for a caller asking for screen access and an OTP—until Bytes spots the red flags.</p>
-          <p>Learn to find support through official apps and websites, and keep your OTPs, PINs, and screen access private.</p>
+          <span class="issue-label">New comic · Episode 002</span>
+          <h3>Pause before<br>you call!</h3>
+          <p>A quick search can lead to a fake customer-care number. Learn how scammers use urgency, screen-sharing requests, and OTP tricks to steal your information.</p>
+          <p>Find support through the service’s official app or website. Never share an OTP, UPI PIN, password, or screen access with a caller.</p>
           <a class="pill" href="/episode-002.html">Read Episode 002 ↓</a>
         </div>
-        <div class="feature-art" aria-label="Episode 002 comic preview">
-          <img src="/assets/episode-002-fake-customer-care.jpg" alt="Bit and Bytes investigate a fake customer-care scam" style="display:block;position:relative;z-index:1;width:100%;height:auto;max-height:430px;object-fit:contain;border-radius:12px">
-        </div>
+        <a class="feature-art" href="/episode-002.html" aria-label="Read Episode 002: The Fake Customer Care Trap" style="text-decoration:none">
+          <img src="/assets/episode-002-fake-customer-care.jpg" alt="Colourful Bit and Bytes comic preview for Episode 002: The Fake Customer Care Trap" style="display:block;position:relative;z-index:1;width:100%;height:auto;max-height:430px;object-fit:contain;border-radius:12px">
+        </a>
       </article>
-      <div id="tips" class="tips">
-        <div class="tip"><div class="tip-num">SAFETY CHECK 01</div><h4>Don’t tap the message link</h4><p>Unexpected delivery texts can be fake—even when they use a familiar courier name or logo.</p></div>
-        <div class="tip"><div class="tip-num">SAFETY CHECK 02</div><h4>Track it the official way</h4><p>Open the courier’s official app or type its website address yourself. Check your order there.</p></div>
-        <div class="tip"><div class="tip-num">SAFETY CHECK 03</div><h4>Never share payment secrets</h4><p>Don’t enter card details, UPI PINs, passwords, or one-time codes on a link from an unexpected text.</p></div>
-      </div>
-      <p class="small-note">Already clicked? Stop entering information. Contact your bank or payment provider immediately if you shared payment details, and report suspected cybercrime through your country’s official channels.</p>
     </section>
 
+    <section id="episodes" class="wrap">
+      <div class="section-head">
+        <div><div class="kicker">The comic library</div><h2>Explore episodes.</h2></div>
+        <p>Small stories. Big lessons. Catch up with Bit and Bytes, then come back for the next digital mystery.</p>
+      </div>
+      <div class="episode-grid">
+        <article class="episode-card">
+          <div class="episode-art episode-one-art" aria-hidden="true"><span>₹25</span><strong>DELIVERY<br>SCAM</strong></div>
+          <div class="episode-copy">
+            <span class="issue-label">Episode 001 · Scam alert</span>
+            <h3>The ₹25 Delivery Scam</h3>
+            <p>A tiny payment request can lead to a fake parcel website. Learn to spot suspicious links and verify delivery updates safely.</p>
+            <a class="pill" href="/episode-001.html">Read Episode 001 →</a>
+          </div>
+        </article>
+        <article class="episode-card">
+          <a class="episode-art episode-two-art" href="/episode-002.html" aria-label="Read Episode 002">
+            <img src="/assets/episode-002-fake-customer-care.jpg" alt="Episode 002 comic artwork showing Bit and Bytes stopping a fake customer-care scam">
+          </a>
+          <div class="episode-copy">
+            <span class="issue-label">Episode 002 · New episode</span>
+            <h3>The Fake Customer Care Trap</h3>
+            <p>A fake support number, a risky screen-share request, and one smart warning from Bytes. Verify before you trust.</p>
+            <a class="pill" href="/episode-002.html">Read Episode 002 →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="topics" class="wrap">
+      <div class="section-head">
+        <div><div class="kicker">Learn the smart habits</div><h2>Cyber safety, made simple.</h2></div>
+        <p>Quick checks you can use every day—whether a message, call, payment request, or link feels suspicious.</p>
+      </div>
+      <div class="tips">
+        <div class="tip"><div class="tip-num">LINKS &amp; MESSAGES</div><h4>Pause before you tap</h4><p>Unexpected messages that create urgency or ask for payment deserve a second look. Verify through the official app or website.</p></div>
+        <div class="tip"><div class="tip-num">CALLS &amp; SUPPORT</div><h4>Keep private details private</h4><p>Never share OTPs, UPI PINs, passwords, or screen access with someone who contacts you claiming to be support.</p></div>
+        <div class="tip"><div class="tip-num">IF SOMETHING FEELS WRONG</div><h4>Stop and report</h4><p>End suspicious calls, contact your bank or service using a verified channel, and report cybercrime through official services.</p></div>
+      </div>
+      <p class="small-note">In India, report cyber financial fraud promptly by calling 1930 or visiting <a href="https://cybercrime.gov.in/" target="_blank" rel="noopener noreferrer">cybercrime.gov.in</a>.</p>
+    </section>
     <section id="team" class="team">
       <div class="wrap">
         <div class="team-intro">
-          <div class="kicker">Meet your guides · Issue #001</div>
+          <div class="kicker">Meet your guides</div>
           <h2>Brains, bytes &amp; better clicks.</h2>
           <p>Two curious characters. One mission: make cyber awareness simple, memorable, and a little more fun.</p>
         </div>
         <figure class="team-art">
-          <img src="/assets/bit-and-bytes-team.png" alt="Byte, the bearded human cyber guide, beside Bits, the friendly white AI robot">
-          <figcaption>BYTE + BITS · YOUR DIGITAL SIDEKICKS</figcaption>
+          <img src="/assets/bit-and-bytes-team.png" alt="Bit, the human cyber detective, beside Bytes, the friendly AI robot">
+          <figcaption>BIT + BYTES · YOUR DIGITAL SIDEKICKS</figcaption>
         </figure>
         <div class="team-grid" aria-label="Meet the ByteSize Brain characters">
           <article class="character bit">
             <div class="character-media" aria-hidden="true"><img src="/assets/bit-and-bytes-team.png" alt=""></div>
             <div>
-              <div class="role">The human detective</div><h3>Byte</h3>
+              <div class="role">The human detective</div><h3>Bit</h3>
               <p>Curious, sharp-eyed, and always asking: “Does this message actually make sense?” Byte helps spot red flags before you click.</p>
               <div class="speech">“Hold up. Who sent this link?”</div>
             </div>
@@ -166,13 +194,13 @@
           <article class="character bytes">
             <div class="character-media" aria-hidden="true"><img src="/assets/bit-and-bytes-team.png" alt=""></div>
             <div>
-              <div class="role">Your AI sidekick</div><h3>Bits</h3>
+              <div class="role">Your AI sidekick</div><h3>Bytes</h3>
               <p>Friendly, fast, and full of bite-sized knowledge. Bits turns confusing cyber topics into simple steps anyone can use.</p>
               <div class="speech">“Psst… check that link before you click!”</div>
             </div>
           </article>
         </div>
-        <div class="team-cta"><a class="pill" href="/episode-001.html">Explore the Cyber World <span aria-hidden="true">→</span></a></div>
+        <div class="team-cta"><a class="pill" href="/episode-002.html">Read the latest episode <span aria-hidden="true">→</span></a></div>
       </div>
     </section>
 
