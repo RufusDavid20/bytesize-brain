@@ -29,18 +29,23 @@ export default async function handler(req, res) {
 
   try {
     const response = await fetch(
-      `${supabaseUrl}/rest/v1/newsletter_subscribers?on_conflict=email`,
+      `${supabaseUrl}/rest/v1/newsletter_subscribers`,
       {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
           "apikey": publishableKey,
           "Authorization": `Bearer ${anonKey}`,
-          "Prefer": "resolution=ignore-duplicates,return=representation"
+          "Prefer": "return=minimal"
         },
         body: JSON.stringify({ email, source: "website" })
       }
     );
+
+    if (response.status === 409) {
+      // The email has a unique constraint, so a conflict means it is already subscribed.
+      return res.status(200).json({ ok: true, alreadySubscribed: true });
+    }
 
     if (!response.ok) {
       // Log only status, never email addresses or credentials.
@@ -50,9 +55,7 @@ export default async function handler(req, res) {
       });
     }
 
-    const inserted = await response.json().catch(() => []);
-    const alreadySubscribed = !Array.isArray(inserted) || inserted.length === 0;
-    return res.status(200).json({ ok: true, alreadySubscribed });
+    return res.status(200).json({ ok: true, alreadySubscribed: false });
   } catch (error) {
     console.error("Newsletter signup request failed.");
     return res.status(502).json({
