@@ -278,7 +278,7 @@
         const result = await response.json().catch(() => ({}));
         if (!response.ok) throw new Error(result.error || "We couldn't save your subscription. Please try again.");
         successMessage.hidden = false;
-        formStatus.textContent = result.alreadySubscribed ? "You're already subscribed — welcome back!" : "";
+        formStatus.textContent = result.alreadySubscribed ? "You're already subscribed — welcome back!" : (result.welcomeEmailSent ? "Your welcome email is on its way — check your inbox!" : "You're subscribed! Your welcome email couldn't be sent just yet.");
         subscribeForm.reset();
       } catch (error) {
         formStatus.textContent = error.message || "Something went wrong. Please try again shortly.";
