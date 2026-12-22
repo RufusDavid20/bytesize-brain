@@ -1,6 +1,6 @@
 import { createHash, randomBytes } from "node:crypto";
 
-const emailPattern = /^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/;
+const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
 function sha256(value) {
   return createHash("sha256").update(value).digest("hex");
