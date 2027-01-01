@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+<title id="title">ByteSize Brain</title><desc id="desc">Bit and Bytes, a cyber detective and friendly robot, beside the ByteSize Brain wordmark.</desc>
+<defs><linearGradient id="red" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ff5268"/><stop offset="1" stop-color="#ed1734"/></linearGradient></defs>
+<g transform="translate(10 10)">
+<circle cx="142" cy="140" r="128" fill="url(#red)"/>
+<!-- Bit -->
+<path d="M45 250c-12-48-4-103 22-139 19-26 48-38 75-35 34 3 54 30 57 64 2 26-6 49-20 67l-3 43z" fill="#11121a" stroke="#fff" stroke-width="8" stroke-linejoin="round"/>
+<path d="M82 95c-12-31 7-65 38-72 27-7 56 5 66 31 5 14 2 32-7 44-25-10-65-10-97-3z" fill="#11121a" stroke="#fff" stroke-width="8" stroke-linejoin="round"/>
+<path d="M100 132c0-9 7-16 16-16s16 7 16 16m20 0c0-9 7-16 16-16s16 7 16 16" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round"/>
+<path d="M124 166c15 14 34 14 49-1" fill="none" stroke="#ff5268" stroke-width="7" stroke-linecap="round"/>
+<path d="M64 235c20-25 42-33 65-33 26 0 49 12 66 33" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round"/>
+<!-- Bytes robot -->
+<path d="M211 104v-17m0 0c0-9 7-16 16-16s16 7 16 16" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round"/>
+<rect x="184" y="105" width="103" height="93" rx="28" fill="#f7f7f7" stroke="#11121a" stroke-width="8"/>
+<rect x="198" y="119" width="75" height="64" rx="18" fill="#11121a"/>
+<path d="M215 145l10 7m27-7-10 7" stroke="#ff5268" stroke-width="7" stroke-linecap="round"/>
+<path d="M218 164c10 9 25 9 35 0" fill="none" stroke="#ff5268" stroke-width="6" stroke-linecap="round"/>
+<path d="M198 201h75l12 49h-99z" fill="#f7f7f7" stroke="#11121a" stroke-width="8" stroke-linejoin="round"/>
+<text x="235" y="237" text-anchor="middle" font-family="Arial,sans-serif" font-size="31" font-weight="900" fill="#ed1734">B</text>
+</g>
+<g font-family="Arial,Helvetica,sans-serif" font-weight="900" letter-spacing="-5">
+<text x="330" y="177" font-size="112" fill="#f8f8fb">ByteSize</text>
+<text x="775" y="177" font-size="112" fill="#ff334e">Brain</text>
+</g>
+<path d="M780 207c130 18 260 18 380 0" fill="none" stroke="#ff334e" stroke-width="10" stroke-linecap="round"/>
+<path d="M1157 68l8-22m20 40 18-18m-2 42 24-5" stroke="#ff334e" stroke-width="9" stroke-linecap="round"/>
+</svg>
