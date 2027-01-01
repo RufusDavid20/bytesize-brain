@@ -15,7 +15,7 @@
     *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:radial-gradient(ellipse at 80% 0%,#1d1115 0%,var(--bg) 42%);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.55}
     a{color:inherit} .wrap{width:min(var(--max),calc(100% - 40px));margin:auto}
     .nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:22px 0;border-bottom:1px solid #ffffff14}
-    .brand{display:flex;align-items:center;gap:11px;text-decoration:none;font-weight:950;letter-spacing:-.04em;font-size:1.22rem}.brand-mark{width:40px;height:40px;border-radius:13px;background:var(--red);display:grid;place-items:center;color:white;font-size:1.45rem;box-shadow:4px 4px 0 var(--red);transform:rotate(-4deg)}
+    .brand{display:flex;align-items:center;text-decoration:none;min-width:0}.brand img{display:block;width:min(330px,55vw);height:auto;max-height:76px;object-fit:contain;object-position:left center}
     .navlinks{display:flex;align-items:center;gap:clamp(10px,1.8vw,25px)}.navlinks a{text-decoration:none;color:var(--muted);font-size:.93rem;font-weight:700}.navlinks a:hover{color:white}
     .menu-toggle{display:none;background:transparent;border:1px solid #ffffff55;color:var(--ink);border-radius:8px;padding:9px 12px;font:800 .9rem inherit;cursor:pointer}
     .navlinks .pill{color:#fff;background:var(--red)}
@@ -81,13 +81,13 @@
     footer{padding:30px 0 40px;color:var(--muted);font-size:.88rem}.footer-row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:24px}.footer-row strong{color:var(--ink)}
     .small-note{font-size:.8rem;color:#8e8b9d;margin-top:18px}
     @media(max-width:900px){.hero{grid-template-columns:1fr;padding-top:46px}.hero-art{max-width:760px;width:100%}.feature{grid-template-columns:1fr}.feature-art{min-height:260px}.tips{grid-template-columns:1fr}.team-grid{grid-template-columns:1fr}.section-head{align-items:start;flex-direction:column}.subscribe{align-items:flex-start;flex-direction:column}.subscribe-form{width:100%}.nav{flex-wrap:wrap}.menu-toggle{display:block}.navlinks{display:none;flex:0 0 100%;flex-direction:column;align-items:stretch;gap:0;padding:8px 0 14px}.navlinks.open{display:flex}.navlinks a{padding:12px 8px;border-top:1px solid #ffffff16}.navlinks .pill{align-self:flex-start;margin-top:10px}}
-    @media(max-width:480px){.wrap{width:min(var(--max),calc(100% - 28px))}.hero{padding-top:34px;gap:28px}.hero p{font-size:1rem}.nav{padding:15px 0}.brand{font-size:1.05rem}.brand-mark{width:35px;height:35px}.character{padding:17px;gap:14px}.avatar{flex-basis:70px;width:70px;height:70px;font-size:2.4rem;border-radius:20px}.subscribe{padding:22px}.subscribe-fields{flex-direction:column}.subscribe .subscribe-submit{width:100%;justify-content:center;padding:13px}.ticker-inner{gap:12px;font-size:.68rem}.hero-art:before{inset:7px -5px -5px 7px}.tape{right:5px;top:-12px;font-size:.65rem}h1{font-size:clamp(3rem,16vw,4.2rem)}}
+    @media(max-width:480px){.wrap{width:min(var(--max),calc(100% - 28px))}.hero{padding-top:34px;gap:28px}.hero p{font-size:1rem}.nav{padding:15px 0}.brand img{width:min(260px,68vw);max-height:62px}.character{padding:17px;gap:14px}.avatar{flex-basis:70px;width:70px;height:70px;font-size:2.4rem;border-radius:20px}.subscribe{padding:22px}.subscribe-fields{flex-direction:column}.subscribe .subscribe-submit{width:100%;justify-content:center;padding:13px}.ticker-inner{gap:12px;font-size:.68rem}.hero-art:before{inset:7px -5px -5px 7px}.tape{right:5px;top:-12px;font-size:.65rem}h1{font-size:clamp(3rem,16vw,4.2rem)}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
   </style>
 </head>
 <body>
   <header class="wrap nav">
-    <a class="brand" href="#" aria-label="ByteSize Brain home"><span class="brand-mark">B</span><span>ByteSize <span style="color:var(--teal)">Brain</span></span></a>
+    <a class="brand" href="/" aria-label="ByteSize Brain home"><img src="/assets/bytesize-brain-logo.svg" alt="ByteSize Brain — Bit and Bytes" width="330" height="83"></a>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menu ☰</button>
     <nav class="navlinks" id="main-nav" aria-label="Main navigation">
       <a href="#">Home</a><a href="#episodes">Episodes</a><a href="#topics">Topics</a><a href="#topics">Resources</a><a href="#team">About</a><a class="pill" href="/episode-002.html">Latest episode ↘</a>
