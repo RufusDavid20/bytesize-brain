@@ -13,7 +13,7 @@
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#241116 0%,var(--bg) 44%);color:var(--ink);font:16px/1.55 Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
 a{color:inherit}.wrap{width:min(var(--max),calc(100% - 36px));margin:auto}
 header{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:18px 0;border-bottom:1px solid #ffffff22}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:1000;letter-spacing:-.04em;font-size:1.2rem}.mark{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:var(--red);border:2px solid white;box-shadow:3px 3px 0 white;color:white;font-weight:1000}
+.brand{display:flex;align-items:center;text-decoration:none;min-width:0}.brand img{display:block;width:min(330px,70vw);height:auto;max-height:78px;object-fit:contain;object-position:left center}
 nav{display:flex;align-items:center;gap:20px}nav a{text-decoration:none;color:var(--muted);font-weight:750}nav a:hover{color:white}.nav-cta{border:1px solid var(--red);padding:8px 12px;color:white}
 .hero{padding:36px 0 20px;display:flex;justify-content:space-between;align-items:end;gap:20px}.eyebrow{color:var(--red);font-weight:950;letter-spacing:.13em;text-transform:uppercase;font-size:.78rem}.hero h1{font-size:clamp(2.3rem,6vw,5.2rem);line-height:.98;letter-spacing:-.065em;margin:12px 0}.hero h1 span{color:var(--yellow)}.hero p{color:var(--muted);max-width:700px;margin:0}.issue-stamp{border:1px solid #ffffff55;padding:10px 13px;font:900 .76rem ui-monospace,monospace;letter-spacing:.08em;white-space:nowrap}
 .artwork{margin:24px auto 30px;border:2px solid #f8f7fb;box-shadow:9px 9px 0 var(--red);background:#07070a;max-width:100%;overflow:hidden}.artwork img{display:block;width:100%;height:auto}.art-fallback{padding:40px;text-align:center;color:var(--muted)}.art-fallback strong{display:block;color:var(--yellow);font-size:1.4rem;margin-bottom:8px}
@@ -26,7 +26,7 @@ footer{border-top:1px solid var(--line);padding:24px 0 36px;color:var(--muted);f
 </head>
 <body>
 <header class="wrap">
-  <a class="brand" href="/" aria-label="ByteSize Brain home"><span class="mark">B!</span><span>BYTESIZE BRAIN<br><small style="font-size:.58em;letter-spacing:.12em">SMALL CLIPS. BIG BRAIN.</small></span></a>
+  <a class="brand" href="/" aria-label="ByteSize Brain home"><img src="/assets/bytesize-brain-logo.svg" alt="ByteSize Brain — Bit and Bytes" width="330" height="83"></a>
   <nav aria-label="Episode navigation"><a href="/">Home</a><a href="/episode-001.html">Episode 001</a><a href="/#subscribe">Subscribe</a></nav>
 </header>
 <main class="wrap">
